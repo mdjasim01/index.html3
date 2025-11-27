@@ -1,0 +1,85 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Bill</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        margin: 40px;
+        }
+        .table{
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #eee;
+        }
+            table{
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        }
+        .text-right{
+            text-align: right;
+    }
+    .total-row{
+        font-weight: bold;
+    }
+    </style>
+</head>
+<br><br><br><br><br><br><br>
+<body>
+
+    <div class="table">
+        <h1>The Marina restaurant</h1>
+        <h2> Invoice Bill</h2>
+        <p><strong>Invoice No:</strong> 102</p>
+        <strong>Date:</strong> 21/10/2025<br>
+        <strong>Bill To:</strong> mohamed jasim</p>
+
+        <table border="1px">
+            <tr>
+                 <th>No</th>
+                 <th>Description</th>
+                 <th>Qty</th>
+                 <th>Unit Price</th>
+                 <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>chicken biriyani</td>
+                <td>2</td>
+                <td class="text-right">250</td>
+                <td class="text-right">500</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>chicken 65</td>
+                <td>1</td>
+                <td class="text-right">180</td>
+                <td class="text-right">180</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>tandoori (full)</td>
+                <td>1</td>
+                <td class="text-right">550</td>
+                <td class="text-right">550</td>
+            </tr>
+
+            <tr class="total-row">
+            <td colspan="4" class="text-right">GST (3%))</td>
+            <td class="text-right">30</td>
+        </tr>
+
+        <tr class="total-row">
+            <td colspan="4" class="text-right">Total</td>
+            <td class="text-right">₹1060</td>
+        </tr>
+        </table>
+        <p><strong>Payment Method:</strong>Online payment<br>
+        <strong>Note:</strong>Thank for your order</p>
+    </div>
+</body>
+</html>
